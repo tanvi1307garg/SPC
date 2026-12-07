@@ -1,0 +1,32 @@
+PRACTICAL 26: Structure for student details (array of structures)
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To implement a structure for student details. Store multiple students in an array and display their information.
+
+CONCEPT USED
+A structure is a user-defined type that groups related data of different types. An array of structures holds many records, accessed with the dot operator.
+
+EXPLANATION
+A structure groups variables of different types under one name. An array of structures stores the records of many students, and each member is accessed using the dot operator, for example s[i].name. The program reads three students and displays their details in a table.
+
+SOURCE FILE
+Practical_26.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter roll, name, marks of student 1: 101 Tanvi 88.5
+Enter roll, name, marks of student 2: 102 Aman 76
+Enter roll, name, marks of student 3: 103 Riya 91.25
+
+Roll No    Name            Marks
+---------------------------------
+101        Tanvi           88.50
+102        Aman            76.00
+103        Riya            91.25
+
+HOW TO COMPILE AND RUN
+gcc Practical_26.c -o Practical_26
+./Practical_26      (Windows: Practical_26.exe)

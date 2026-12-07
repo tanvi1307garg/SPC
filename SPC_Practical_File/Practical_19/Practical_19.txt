@@ -1,0 +1,27 @@
+PRACTICAL 19: Prime numbers between intervals using function
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a program to display prime numbers between intervals using a function.
+
+CONCEPT USED
+Functions divide a program into reusable blocks. A function can take parameters and return a result, such as whether a given number is prime.
+
+EXPLANATION
+A user-defined function groups a block of code under a name and can be called many times. The function isPrime() returns 1 if a number is prime and 0 otherwise. The program calls it for every number between the given limits and prints the prime numbers.
+
+SOURCE FILE
+Practical_19.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter lower limit: 10
+Enter upper limit: 50
+Prime numbers between 10 and 50 are:
+11 13 17 19 23 29 31 37 41 43 47
+
+HOW TO COMPILE AND RUN
+gcc Practical_19.c -o Practical_19
+./Practical_19      (Windows: Practical_19.exe)

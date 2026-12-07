@@ -1,0 +1,34 @@
+PRACTICAL 1: Install C compiler and first Hello, World! program
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To install a C compiler (GCC/Code::Blocks), set up the IDE, and compile and run the first "Hello, World!" program. To understand program structure, preprocessors and the compilation flow.
+
+CONCEPT USED
+A compiler such as GCC translates C source code into machine code. Building a program involves preprocessing, compiling, assembling and linking.
+
+EXPLANATION
+A C program is first processed by the preprocessor, which handles directives such as #include. The compiler then converts it to assembly, the assembler produces object code, and the linker joins it with the library code to create the executable. The program prints a message using printf() from stdio.h and returns 0 to show successful execution.
+
+STEPS
+Step 1: Download Code::Blocks with MinGW (GCC compiler) from codeblocks.org.
+Step 2: Run the installer, keep the default settings and finish the installation.
+Step 3: Open Code::Blocks and select GNU GCC Compiler under Settings, Compiler.
+Step 4: Choose File, New, Project, then Console Application, and select C.
+Step 5: Enter a project title and folder, then click Finish.
+Step 6: Open main.c under Sources, type the program and save it with Ctrl+S.
+Step 7: Click Build and Run (F9) to compile and execute the program.
+Step 8: Check that Hello, World! appears in the console window.
+
+SOURCE FILE
+Practical_1.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Hello, World!
+
+HOW TO COMPILE AND RUN
+gcc Practical_1.c -o Practical_1
+./Practical_1      (Windows: Practical_1.exe)

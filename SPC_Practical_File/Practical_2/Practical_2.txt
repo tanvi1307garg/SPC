@@ -1,0 +1,24 @@
+PRACTICAL 2: Hello, C! program with comments
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a simple C program to print "Hello, C!" on the screen, include comments, experiment with the main() function and basic syntax, and compile and run the program.
+
+CONCEPT USED
+Every C program begins execution at main(). The printf() function displays output, while comments describe the code and are ignored by the compiler.
+
+EXPLANATION
+Every C program starts executing from the main() function. Comments are ignored by the compiler and are written using // for a single line or /* */ for several lines. The program prints a message using printf() and ends with return 0.
+
+SOURCE FILE
+Practical_2.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Hello, C!
+
+HOW TO COMPILE AND RUN
+gcc Practical_2.c -o Practical_2
+./Practical_2      (Windows: Practical_2.exe)

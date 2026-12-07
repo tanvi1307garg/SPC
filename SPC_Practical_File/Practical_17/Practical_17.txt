@@ -1,0 +1,29 @@
+PRACTICAL 17: Multiplication table pattern (6 x 6)
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a program to print the following pattern: a 6 x 6 number pattern in which row i contains the multiples of i (1 2 3 4 5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36).
+
+CONCEPT USED
+Nested loops produce a grid of rows and columns. The product of the two loop counters gives each value, and a field width keeps columns aligned.
+
+EXPLANATION
+In this pattern row i contains the multiples of i, so the value printed at row i and column j is i * j. Two nested for loops are used, and the width specifier %-4d keeps the numbers aligned in columns.
+
+SOURCE FILE
+Practical_17.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+1   2   3   4   5   6
+2   4   6   8   10  12
+3   6   9   12  15  18
+4   8   12  16  20  24
+5   10  15  20  25  30
+6   12  18  24  30  36
+
+HOW TO COMPILE AND RUN
+gcc Practical_17.c -o Practical_17
+./Practical_17      (Windows: Practical_17.exe)

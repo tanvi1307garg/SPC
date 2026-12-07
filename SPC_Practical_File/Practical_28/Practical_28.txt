@@ -1,0 +1,27 @@
+PRACTICAL 28: Add two complex numbers using structures
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To create a program to add two complex numbers using the concept of structures in C.
+
+CONCEPT USED
+A structure can represent a complex number with real and imaginary members. It can be passed to a function and returned from it like any value.
+
+EXPLANATION
+A complex number has a real and an imaginary part, so a structure with two float members is used to represent it. The add() function receives two structures, adds the real and imaginary parts separately and returns the result as a structure.
+
+SOURCE FILE
+Practical_28.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter real and imaginary part of first number: 3 4
+Enter real and imaginary part of second number: 5 -2
+
+(3.0 +4.0i) + (5.0 -2.0i) = 8.0 +2.0i
+
+HOW TO COMPILE AND RUN
+gcc Practical_28.c -o Practical_28
+./Practical_28      (Windows: Practical_28.exe)

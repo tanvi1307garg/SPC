@@ -1,0 +1,27 @@
+PRACTICAL 27: Add two distances in inch and feet using structures
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To create a program to add two distances in inch and feet using the concept of structures.
+
+CONCEPT USED
+Structures keep related measurements together. Corresponding members are added separately, and inches of 12 or more are carried over into feet.
+
+EXPLANATION
+A structure Distance with the members feet and inch is used to store a length. The two distances are added member by member, and if the inches become 12 or more, 12 inches are converted into 1 foot.
+
+SOURCE FILE
+Practical_27.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter feet and inch of first distance: 5 8.5
+Enter feet and inch of second distance: 3 6.5
+
+Sum = 9 feet 3.0 inch
+
+HOW TO COMPILE AND RUN
+gcc Practical_27.c -o Practical_27
+./Practical_27      (Windows: Practical_27.exe)

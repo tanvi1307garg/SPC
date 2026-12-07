@@ -1,0 +1,44 @@
+PRACTICAL 7: Operators in C
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To implement a program to perform arithmetic, relational, logical, assignment, increment/decrement and bitwise operations. Display the results clearly.
+
+CONCEPT USED
+Operators perform actions on operands. Arithmetic ones calculate, relational and logical ones test conditions, and bitwise ones work on single bits.
+
+EXPLANATION
+C provides arithmetic (+ - * / %), relational (> < ==), logical (&& || !), assignment (= += -=), increment/decrement (++ --) and bitwise (& | ^ ~ << >>) operators. The program reads two integers and displays the result of each group of operators.
+
+SOURCE FILE
+Practical_7.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter two integers (a and b): 15 4
+
+--- Arithmetic ---
+a + b = 19, a - b = 11
+a * b = 60, a / b = 3, a % b = 3
+--- Relational ---
+a > b: 1, a < b: 0, a == b: 0
+--- Logical ---
+(a>0 && b>0): 1, (a>0 || b<0): 1, !(a>b): 0
+--- Assignment ---
+c += b : 19
+c -= 2 : 17
+c *= 2 : 34
+--- Increment / Decrement ---
+c = a++ : c = 15, a = 16
+c = ++a : c = 17, a = 17
+c = b-- : c = 4, b = 3
+c = --b : c = 2, b = 2
+--- Bitwise ---
+a & b = 8, a | b = 14, a ^ b = 6
+~a = -13, a << 1 = 24, a >> 1 = 6
+
+HOW TO COMPILE AND RUN
+gcc Practical_7.c -o Practical_7
+./Practical_7      (Windows: Practical_7.exe)

@@ -1,0 +1,31 @@
+PRACTICAL 22: Array: total, average, highest and lowest; 2D matrix addition
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+CONCEPT USED
+An array stores values of one type in adjacent memory, accessed by index. One index suits a list, and two indices represent rows and columns.
+
+EXPLANATION
+An array stores several values of the same type in consecutive memory locations, accessed by an index starting from 0. The program stores the marks of five students and finds the total, average, highest and lowest marks. A two-dimensional array is used to add two 3 x 3 matrices element by element.
+
+SOURCE FILE
+Practical_22.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter marks of 5 students: 78 85 92 67 88
+Total = 410, Average = 82.00
+Highest = 92, Lowest = 67
+
+Matrix addition (A + B):
+  10  10  10
+  10  10  10
+  10  10  10
+
+HOW TO COMPILE AND RUN
+gcc Practical_22.c -o Practical_22
+./Practical_22      (Windows: Practical_22.exe)

@@ -1,0 +1,30 @@
+PRACTICAL 21: Storage classes: auto, static, register, extern
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To experiment with auto, static, register and extern variables.
+
+CONCEPT USED
+A storage class sets the scope and lifetime of a variable. auto is local, static keeps its value, register asks for speed, and extern links globals.
+
+EXPLANATION
+Storage classes decide the scope, lifetime and default value of a variable. An auto variable is created on each call, a static variable keeps its value between calls, a register variable is stored in a CPU register for fast access, and an extern variable refers to a global variable defined elsewhere.
+
+SOURCE FILE
+Practical_21.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Calling counter() three times:
+auto a = 1, static s = 1
+auto a = 1, static s = 2
+auto a = 1, static s = 3
+
+extern variable ext = 500
+global variable g   = 100
+
+HOW TO COMPILE AND RUN
+gcc Practical_21.c -o Practical_21
+./Practical_21      (Windows: Practical_21.exe)

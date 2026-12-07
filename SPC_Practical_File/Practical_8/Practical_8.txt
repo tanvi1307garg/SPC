@@ -1,0 +1,33 @@
+PRACTICAL 8: Ternary operator and type casting
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a program using the ternary operator to find the maximum of three numbers. Perform type casting between int, float and char types.
+
+CONCEPT USED
+The ternary operator chooses between two values based on a condition. Type casting converts data from one type to another, automatically or manually.
+
+EXPLANATION
+The ternary operator (condition ? value1 : value2) is a short form of if-else, and nesting it finds the largest of three numbers. Type casting converts a value from one data type to another, either implicitly by the compiler or explicitly using the (type) operator.
+
+SOURCE FILE
+Practical_8.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter three numbers: 45 78 23
+Maximum of 45, 78 and 23 is 78
+
+--- Type Casting ---
+7 / 2          = 3
+(float)7 / 2   = 3.50
+(int)5.75      = 5
+(int)'A'       = 65
+(char)66       = B
+(float)'A'     = 65.0
+
+HOW TO COMPILE AND RUN
+gcc Practical_8.c -o Practical_8
+./Practical_8      (Windows: Practical_8.exe)

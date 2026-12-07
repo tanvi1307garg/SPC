@@ -1,0 +1,30 @@
+PRACTICAL 9: Evaluation of mathematical equations
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + 1/2 at^2, (iii) T = 2*a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+CONCEPT USED
+C evaluates expressions by operator precedence and associativity. Library functions such as sqrt() in math.h handle operations like square roots.
+
+EXPLANATION
+Mathematical formulae are written in C using arithmetic operators, keeping operator precedence in mind. The square root is calculated with the sqrt() function from math.h. The program reads the values and evaluates V = u + at, S = ut + 1/2 at^2, T = 2a + sqrt(b) + 9c and H = sqrt(b^2 + p^2).
+
+SOURCE FILE
+Practical_9.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter u, a and t : 10 2 5
+Enter b, c and p : 16 3 12
+
+(i)   V = u + at            = 20.00
+(ii)  S = ut + 1/2 at^2     = 75.00
+(iii) T = 2a + sqrt(b) + 9c = 35.00
+(iv)  H = sqrt(b^2 + p^2)   = 20.00
+
+HOW TO COMPILE AND RUN
+gcc Practical_9.c -o Practical_9 -lm
+./Practical_9      (Windows: Practical_9.exe)

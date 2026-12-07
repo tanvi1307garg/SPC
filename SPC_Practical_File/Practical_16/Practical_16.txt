@@ -1,0 +1,38 @@
+PRACTICAL 16: Star patterns (a) and (b)
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a program to print the following patterns: (a) left-aligned triangle of stars and (b) right-aligned triangle of stars, each of 6 rows.
+
+CONCEPT USED
+In nested loops, the inner loop runs completely for each pass of the outer loop. This lets us control the rows, spaces and symbols of a pattern.
+
+EXPLANATION
+Patterns are printed using nested loops, where the outer loop controls the rows and the inner loop controls the columns. Pattern (a) prints i stars in row i, and pattern (b) first prints n - i spaces so that the stars are aligned to the right.
+
+SOURCE FILE
+Practical_16.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Pattern (a):
+*
+**
+***
+****
+*****
+******
+
+Pattern (b):
+     *
+    **
+   ***
+  ****
+ *****
+******
+
+HOW TO COMPILE AND RUN
+gcc Practical_16.c -o Practical_16
+./Practical_16      (Windows: Practical_16.exe)

@@ -1,0 +1,26 @@
+PRACTICAL 13: Count digits and reverse of a number
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To create a program to count the digits in a number and then print the reverse of the number also.
+
+CONCEPT USED
+Digits are processed one at a time using a loop. Each pass takes the last digit with % 10, increases a count and appends the digit to the reverse.
+
+EXPLANATION
+The last digit of a number is obtained with the % 10 operator and removed with / 10. Repeating this in a while loop counts the digits and, by building rev = rev * 10 + digit, creates the reverse of the number.
+
+SOURCE FILE
+Practical_13.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter a number: 12345
+Number of digits in 12345 = 5
+Reverse of 12345 = 54321
+
+HOW TO COMPILE AND RUN
+gcc Practical_13.c -o Practical_13
+./Practical_13      (Windows: Practical_13.exe)

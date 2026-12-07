@@ -1,0 +1,36 @@
+PRACTICAL 24: Multiplication of two matrices
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To create a program to multiply two matrices using multi-dimensional arrays.
+
+CONCEPT USED
+Matrices are stored as two-dimensional arrays. Three nested loops multiply each row of the first matrix with each column of the second.
+
+EXPLANATION
+Two matrices are multiplied using three nested loops: C[i][j] is the sum of A[i][k] * B[k][j] for all k. The number of columns of the first matrix must be equal to the number of rows of the second matrix. Here two 3 x 3 matrices are multiplied.
+
+SOURCE FILE
+Practical_24.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter elements of matrix A (3x3):
+1 2 3
+4 5 6
+7 8 9
+Enter elements of matrix B (3x3):
+1 0 0
+0 1 0
+0 0 1
+
+Product of A and B:
+    1    2    3
+    4    5    6
+    7    8    9
+
+HOW TO COMPILE AND RUN
+gcc Practical_24.c -o Practical_24
+./Practical_24      (Windows: Practical_24.exe)

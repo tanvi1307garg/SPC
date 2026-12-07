@@ -1,0 +1,35 @@
+PRACTICAL 29: Employees: array of structure and array within structure
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To implement in C a program to store the information of five employees using both concepts, i.e. array of structure and array within structure.
+
+CONCEPT USED
+A structure may contain an array as a member, and structures may form an array. Together they store several values for each of many employees.
+
+EXPLANATION
+The program combines two ideas: an array of structure (e[5]) stores the records of five employees, and an array within the structure (salary[3]) stores the salary of three months for each employee. The average salary is then calculated and displayed in a table.
+
+SOURCE FILE
+Practical_29.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Employee 1 (id name s1 s2 s3): 101 Aman 30000 32000 31000
+Employee 2 (id name s1 s2 s3): 102 Riya 28000 28500 29000
+Employee 3 (id name s1 s2 s3): 103 Karan 35000 34000 36000
+Employee 4 (id name s1 s2 s3): 104 Neha 40000 41000 42000
+Employee 5 (id name s1 s2 s3): 105 Rohan 25000 26000 27000
+
+ID    Name      Month1   Month2   Month3   Average
+101   Aman      30000    32000    31000    31000.00
+102   Riya      28000    28500    29000    28500.00
+103   Karan     35000    34000    36000    35000.00
+104   Neha      40000    41000    42000    41000.00
+105   Rohan     25000    26000    27000    26000.00
+
+HOW TO COMPILE AND RUN
+gcc Practical_29.c -o Practical_29
+./Practical_29      (Windows: Practical_29.exe)

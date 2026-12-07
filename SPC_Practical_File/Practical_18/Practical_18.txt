@@ -1,0 +1,28 @@
+PRACTICAL 18: Fibonacci, sum of even numbers, break/continue/goto
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use of break, continue and goto in a loop.
+
+CONCEPT USED
+Jump statements change the normal flow. break exits a loop, continue skips to the next pass, and goto moves control to a labelled statement.
+
+EXPLANATION
+The program prints the first 10 Fibonacci numbers and the sum of even numbers up to N. The continue statement skips the rest of the current iteration, break leaves the loop completely, and goto transfers control to a labelled statement.
+
+SOURCE FILE
+Practical_18.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34
+(b) Enter N: 20
+    Sum of even numbers till 20 = 110
+(c) Using break: 1 2 3 4 5
+    Using goto: 1 2 3 4 5
+
+HOW TO COMPILE AND RUN
+gcc Practical_18.c -o Practical_18
+./Practical_18      (Windows: Practical_18.exe)

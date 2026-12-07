@@ -1,0 +1,25 @@
+PRACTICAL 11: Sum of first n natural numbers (while loop)
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To create a program using a while loop to print the sum of first n natural numbers.
+
+CONCEPT USED
+A while loop is an entry-controlled loop that repeats while its condition is true. A counter advances each time, and a variable keeps the total.
+
+EXPLANATION
+A while loop repeats a block of statements as long as its condition is true, and the condition is checked before every iteration. The program adds the numbers 1 to n one by one in the variable sum and prints the final total.
+
+SOURCE FILE
+Practical_11.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter the value of n: 10
+Sum of first 10 natural numbers = 55
+
+HOW TO COMPILE AND RUN
+gcc Practical_11.c -o Practical_11
+./Practical_11      (Windows: Practical_11.exe)

@@ -1,0 +1,28 @@
+PRACTICAL 3: Macros and preprocessor directives
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in the code.
+
+CONCEPT USED
+Preprocessor directives run before compilation. #include adds header files, and #define creates constants and macros that are replaced as text.
+
+EXPLANATION
+Preprocessor directives begin with # and are processed before compilation. #define creates symbolic constants and function-like macros, which are replaced by their values wherever they are used, while #include adds the header file stdio.h. Comments do not affect the output of the program.
+
+SOURCE FILE
+Practical_3.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Value of PI     = 3.14159
+Value of MAX    = 100
+Radius          = 5.0
+Area of circle  = 78.54
+Square of 12    = 144
+
+HOW TO COMPILE AND RUN
+gcc Practical_3.c -o Practical_3
+./Practical_3      (Windows: Practical_3.exe)

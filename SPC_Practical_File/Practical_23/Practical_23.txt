@@ -1,0 +1,26 @@
+PRACTICAL 23: Find all duplicates in an array
+Course: Structured Programming Concepts (26CSE0105)
+Student: Tanvi | Roll No. 2610990006 | Group G10 | Sem 1, B.E. (CSE)
+Chitkara University, Punjab
+======================================================================
+
+AIM
+To practice a program in which an array of integers is given, find all duplicates in the array.
+
+CONCEPT USED
+Duplicates are found by comparing each array element with those after it. A second array records visited positions so no value is counted twice.
+
+EXPLANATION
+To find duplicates, every element is compared with the elements after it. The visited array marks the elements that are already counted so that each duplicate value is displayed only once along with the number of times it occurs.
+
+SOURCE FILE
+Practical_23.c (in this folder)
+
+SAMPLE OUTPUT (as captured in the practical file PDF)
+Enter number of elements: 8
+Enter 8 elements: 4 2 7 4 9 2 4 1
+Duplicate elements: 4 (3 times)  2 (2 times)
+
+HOW TO COMPILE AND RUN
+gcc Practical_23.c -o Practical_23
+./Practical_23      (Windows: Practical_23.exe)
